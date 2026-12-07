@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заявка — Тарра</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/request.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-text">Тарра</span>
+          <span class="logo-icon">
+          <img src="images/vector.png" alt="Тарра" class="logo-vector">
+          <span class="logo-sub">Тарра</span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">О нас</a>
+        <a href="advantages.html">Плюсы</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html" >Адреса</a>
+        <a href="request.html" class="active">Заявка</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="request">
+    <div class="container">
+      <form class="request__form" id="request-form" method="post">
+        <h2 class="request__title">Запись в сервис</h2>
+        <label class="request__field">Имя
+          <input class="request__input" type="text" name="name" required>
+        </label>
+        <label class="request__field">Электронная почта
+          <input class="request__input" type="email" name="email" required>
+        </label>
+        <label class="request__field">Дата посещения
+          <input class="request__input" type="date" name="date" required>
+        </label>
+        <label class="request__field">Услуга
+          <select class="request__input" name="service">
+            <option>Диагностика</option>
+            <option>Ремонт</option>
+            <option>Техническое обслуживание</option>
+          </select>
+        </label>
+        <label><input type="checkbox" name="consent" required> Согласен на обработку данных</label>
+        <button class="request__button" type="submit">Отправить заявку</button>
+        <p class="request__status" id="request-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Тарра. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
