@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Адреса — Тарра</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/schedule.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-text">Тарра</span>
+          <span class="logo-icon">
+          <img src="images/vector.png" alt="Тарра" class="logo-vector">
+          <span class="logo-sub">Тарра</span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">О нас</a>
+        <a href="advantages.html">Плюсы</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html" class="active">Адреса</a>
+        <a href="request.html">Заявка</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="contacts">
+    <span class="section-label section-label-light">Адреса</span>
+    <div class="container contacts-inner">
+      <h2 class="contacts-title">Где нас найти?</h2>
+
+      <div class="contacts-map">
+        <img src="images/map.jpg" alt="Карта — Молодогвардейская улица">
+      </div>
+
+      <p class="contacts-address">
+        г. Самара, ул. Молодогвардейская, д. 151<br>
+        <a href="tel:+79879238714" class="contacts-phone">+7 987 923-87-14</a>
+      </p>
+
+      <h3 class="contacts-subtitle">Режим работы</h3>
+      <table class="schedule-table">
+        <caption>График работы магазина и сервиса</caption>
+        <thead>
+          <tr>
+            <th class="align-left">День</th>
+            <th class="align-center">Магазин</th>
+            <th class="align-right">Сервис</th>
+          </tr>
+        </thead>
+        <tbody id="schedule-body"></tbody>
+      </table>
+      <p id="schedule-status" role="status">Загрузка графика...</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Тарра. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
